@@ -1,4 +1,4 @@
-# V.reader Extract
+# V.Reader Extract
 
 Extracts the Flash (.swf) files from VTech V.Reader cartridge dumps and `.bin` packages.
 
